@@ -7,10 +7,27 @@ Part 1: File Handling
 
 
 1. Create a file named college.txt and write your college name, department and year of study into it.
+   with open("college.txt", "w") as file:
+    file.write(f"College Name: {college_name}\n")
+    file.write(f"Department: {department}\n")
+    file.write(f"Year of Study: {year_of_study}\n")
+
+
+
+My_file = [ "NIE\n", "Computer Science\n", "2021"]    
+      with open("college.txt", 'w') as file
+        file.writelines(My_file)
+
 
 2. Write a program to read a file and display its content in lowercase.
+    with open("college.txt",'r')
+      content = file.read();
+
+    print(content.lower())
 
 3. Create a file containing 10 city names and display the names one by one.
+
+
 
 4. Write a program to count the number of lines in a given text file.
 
